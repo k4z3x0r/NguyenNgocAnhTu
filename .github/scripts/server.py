@@ -41,7 +41,8 @@ import uuid
 BASE_DIR = Path(__file__).resolve().parent
 CERTS_DIR = Path(os.environ.get("ANHTU_CERTS_DIR", str(BASE_DIR / "certs")))
 
-SERVER_IP = os.environ.get("SERVER_IP", "13.229.210.222")
+SERVER_IP = os.environ.get("SERVER_IP", "47.128.191.35")
+SERVER_DOMAIN = os.environ.get("SERVER_DOMAIN", "nguyenngocanhtu.duckdns.org")
 UPSTREAM_DNS_LIST = [os.environ.get("UPSTREAM_DNS", "1.1.1.1"), "8.8.8.8", "9.9.9.9"]
 UPSTREAM_PORT = int(os.environ.get("UPSTREAM_PORT", "53"))
 HTTPS_PORT = int(os.environ.get("HTTPS_PORT", "443"))
@@ -680,7 +681,7 @@ def generate_profile_bytes(username: str | None = None) -> bytes:
                 "PayloadDescription": "DNS DoH Singapore • Zalo: 0332413262",
                 "DNSSettings": {
                     "DNSProtocol": "HTTPS",
-                    "ServerURL": f"https://{SERVER_IP}.sslip.io/dns-query",
+                    "ServerURL": f"https://{SERVER_DOMAIN}/dns-query",
                     "ServerAddresses": [SERVER_IP],
                     "SupplementalMatchDomains": sorted(list(TARGET_DOMAINS | {"api.rc-backup.com", "rc-backup.com", "config.app-measurement.com", "app-measurement.com", "locket.adsbynimbus.com", "e.revenuecat.com"}))
                 },

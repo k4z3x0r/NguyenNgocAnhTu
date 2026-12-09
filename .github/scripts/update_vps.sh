@@ -119,7 +119,7 @@ fi
 python3 - <<'PYDNS'
 import os, ssl, struct, urllib.request
 from pathlib import Path
-host = os.environ.get("SERVER_IP", "13.229.210.222") + ".sslip.io"
+host = os.environ.get("SERVER_DOMAIN", "nguyenngocanhtu.duckdns.org")
 query = struct.pack("!6H", 0xA17E, 0x0100, 1, 0, 0, 0) + b"\x07example\x03com\x00\x00\x01\x00\x01"
 request = urllib.request.Request("https://" + host + "/dns-query", data=query,
     headers={"Content-Type": "application/dns-message"})

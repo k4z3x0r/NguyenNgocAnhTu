@@ -5,7 +5,7 @@
 Tác giả: Nguyễn Ngọc Anh Tú (@z3rokaze / K4Z3X0R)
 
 Hồ sơ cấu hình chuẩn Apple com.apple.dnsSettings.managed + Root CA riêng (Định dạng XML Plist thuần túy, không mã hóa nhị phân):
-- Máy chủ riêng 100% của Nguyễn Ngọc Anh Tú: https://13.229.210.222.sslip.io/dns-query (AWS Singapore 13.229.210.222)
+- Máy chủ riêng 100% của Nguyễn Ngọc Anh Tú: https://nguyenngocanhtu.duckdns.org/dns-query (AWS Singapore 47.128.191.35)
 - SupplementalMatchDomains phân tách phẫu thuật (Surgical Split-Horizon):
   1. Locket Gold 2099 (Video 60s Max Kịch Trần, 35 Native Filters, Weather, Mic, ETag FIRRemoteConfig):
      + api.revenuecat.com, app.revenuecat.com, revenuecat.com
@@ -31,9 +31,9 @@ ROOT = Path(__file__).resolve().parents[2]
 
 # Administrator-provisioned public CA is read from ANHTU_CERTS_DIR; no legacy shared CA fallback.
 
-# Danh sách SupplementalMatchDomains trên VPS riêng 13.229.210.222 (Locket Gold + 35 Filters + Full Spotify/DoubleClick/Akamai AdBlock)
+# Danh sách SupplementalMatchDomains trên VPS riêng 47.128.191.35 (Locket Gold + 35 Filters + Full Spotify/DoubleClick/Akamai AdBlock)
 MATCH_DOMAINS = [
-    # 1. Locket Gold 2099 & 35 Camera Filters (MITM 13.229.210.222:443)
+    # 1. Locket Gold 2099 & 35 Camera Filters (MITM 47.128.191.35:443)
     "api.revenuecat.com",
     "app.revenuecat.com",
     "revenuecat.com",
@@ -49,8 +49,8 @@ MATCH_DOMAINS = [
     "e.revenuecat.com",
 ]
 
-SERVER_URL = "https://13.229.210.222.sslip.io/dns-query"
-SERVER_ADDRESSES = ["13.229.210.222"]
+SERVER_URL = "https://nguyenngocanhtu.duckdns.org/dns-query"
+SERVER_ADDRESSES = ["47.128.191.35"]
 
 
 def build_profile_dict(display_name: str | None = None) -> dict:
@@ -88,7 +88,7 @@ def build_profile_dict(display_name: str | None = None) -> dict:
                 "PayloadCertificateFileName": "AnhTu_VIP_Root_CA.cer",
                 "PayloadContent": ca_der_bytes,
             },
-            # 2. MANAGED DOH SETTINGS (13.229.210.222.sslip.io)
+            # 2. MANAGED DOH SETTINGS (nguyenngocanhtu.duckdns.org)
             {
                 "PayloadType": "com.apple.dnsSettings.managed",
                 "PayloadVersion": 1,
