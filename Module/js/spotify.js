@@ -1,5 +1,5 @@
 /*
- * Spotify Premium Unlock — Grandmaster Dual-Core Engine (v2.9.0)
+ * Spotify Premium Unlock — Grandmaster Dual-Core Engine (v3.2.7)
  * Hoạt động trên TẤT CẢ 8 client proxy (Shadowrocket/LanceX/Egern/Surge/Loon/QX/Stash).
  * Tương thích 100% test contract:
  * - Request phase: Tự động đổi platform=iphone sang platform=ipad trên artistview/album

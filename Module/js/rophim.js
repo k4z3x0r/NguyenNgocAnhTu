@@ -56,7 +56,7 @@
 
     recurse(data);
 
-    if (reqUrl && (reqUrl.indexOf("/api/auth/session") !== -1 || reqUrl.indexOf("/user/profile") !== -1 || reqUrl.indexOf("/user/info") !== -1 || reqUrl.indexOf("/user/") !== -1)) {
+    if (reqUrl && (reqUrl.indexOf("/api/auth/session") !== -1 || reqUrl.indexOf("/user/profile") !== -1 || reqUrl.indexOf("/user/info") !== -1 || reqUrl.indexOf("/user/") !== -1 || /\/(?:user|vip)(?:\?|$)/.test(reqUrl))) {
       if (!data.user || typeof data.user !== "object") data.user = {};
       data.user.is_vip = true;
       data.user.vip_expires_at = VIP_EXPIRY_TIMESTAMP;
@@ -85,7 +85,7 @@
   if (objc && typeof objc === "object") {
     objc = patchRophim(objc, url);
   } else {
-    if (url && (url.indexOf("/api/auth/session") !== -1 || url.indexOf("/user/") !== -1)) {
+    if (url && (url.indexOf("/api/auth/session") !== -1 || url.indexOf("/user/") !== -1 || /\/(?:user|vip)(?:\?|$)/.test(url))) {
       objc = {
         user: {
           is_vip: true,

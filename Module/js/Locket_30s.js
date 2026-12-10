@@ -2,7 +2,7 @@
 > Locket Gold 60s Video & Remote Config Unlocker
 > Cho phép quay video 60s, tải lên video 60s từ thư viện, cắt ghép 60s & mở khóa toàn bộ tính năng Gold, Custom Captions & Khung viền VIP
 > Tác giả: Nguyễn Ngọc Anh Tú (z3rokaze)
-> Cập nhật: 2026-11-28 (v3.2.6 - Apex Locket Gold 60s Video, Custom Widget Frames & Ultra HD Upload)
+> Cập nhật: 2026-12-11 (v3.2.7 - Apex Locket Gold 60s Video, Custom Widget Frames & Ultra HD Upload)
 ***********************************************/
 
 (function () {
@@ -55,7 +55,7 @@ if (typeof $response === "undefined" || $response === null) {
   obj.entries = obj.entries || {};
   obj.entries.cache_ttl_seconds = "0";
   obj.entries.client_cache_ttl_sec = "0";
-  obj.Attention = "Bản quyền cấu hình Locket Gold 45s thuộc về Nguyễn Ngọc Anh Tú (z3rokaze) - https://github.com/K4Z3X0R/NguyenNgocAnhTu";
+  obj.Attention = "Bản quyền cấu hình Locket Gold 60s thuộc về Nguyễn Ngọc Anh Tú (z3rokaze) - https://github.com/K4Z3X0R/NguyenNgocAnhTu";
 
     // ============================================================
 
@@ -4432,7 +4432,12 @@ if (typeof $response === "undefined" || $response === null) {
 
     });
 
-        var out = { body: JSON.stringify(obj), status: 200 };
+    var out = { body: JSON.stringify(obj) };
+    if (typeof $task !== "undefined") {
+      out.status = "HTTP/1.1 200 OK";
+    } else {
+      out.status = 200;
+    }
     try {
       var res = (typeof $response !== "undefined" && $response) ? $response : null;
       var h = (res && res.headers) ? Object.assign({}, res.headers) : {};
@@ -4445,7 +4450,7 @@ if (typeof $response === "undefined" || $response === null) {
       delete h["Last-Modified"];
       delete h["last-modified"];
       // Bắt buộc trả về ETag mới để RCNConfigSettings.m cập nhật lastETagUpdateTime -> FIRRemoteConfig.m kích hoạt (activate) ngay lập tức!
-      h["etag"] = '"anhtu-v315-' + out.body.length.toString(16) + '"';
+      h["etag"] = '"anhtu-v327-' + out.body.length.toString(16) + '"';
       out.headers = h;
     } catch (e) {}
     $done(out);

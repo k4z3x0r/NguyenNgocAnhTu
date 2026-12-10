@@ -3,7 +3,7 @@
 > Locket Gold + Generic RC Apps
 > Original: z3rokaze (revenuecat_multi.js)
 > Updated: Nguyễn Ngọc Anh Tú (z3rokaze)
-> Date: 2026-10-30 (v3.2.3 - 130+ Apps RevenueCat VIP Lifetime 2099)
+> Date: 2026-12-11 (v3.2.7 - 130+ Apps RevenueCat VIP Lifetime 2099)
 >
 > CHANGELOG v2.6.0:
 > - FIX: Locket Gold not activating — added first_seen, request_date
