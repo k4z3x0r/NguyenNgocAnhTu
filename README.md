@@ -2,7 +2,7 @@
 
 <!-- HEADER -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:20003B&height=320&section=header&text=%20%E2%9A%A1%20PREMIUM%20UNLOCKER%20&fontSize=60&fontColor=FFFFFF&animation=twinkling&fontAlignY=35&desc=%E2%9C%A8%20Tinh%20Hoa%20M%E1%BB%9F%20Kho%C3%A1%20Premium%20%E2%80%A2%20320%2B%20%E1%BB%A8ng%20D%E1%BB%A5ng%20%E2%80%A2%208%20N%E1%BB%81n%20T%E1%BA%A3ng%20%E2%80%A2%20iOS%2015%2B&descAlignY=55&descSize=20&descColor=00F0FF&stroke=00F0FF&strokeWidth=2"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:20003B&height=320&section=header&text=%20%E2%9A%A1%20PREMIUM%20UNLOCKER%20&fontSize=60&fontColor=FFFFFF&animation=twinkling&fontAlignY=35&desc=%E2%9C%A8%20Tinh%20Hoa%20M%E1%BB%9F%20Kho%C3%A1%20Premium%20%E2%80%A2%20350%2B%20%E1%BB%A8ng%20D%E1%BB%A5ng%20%E2%80%A2%208%20N%E1%BB%81n%20T%E1%BA%A3ng%20%E2%80%A2%20iOS%2015%2B&descAlignY=55&descSize=20&descColor=00F0FF&stroke=00F0FF&strokeWidth=2"/>
 
 <br>
 
@@ -24,7 +24,7 @@
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <a href="https://github.com/K4Z3X0R/NguyenNgocAnhTu">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&duration=3500&pause=1200&color=00F0FF&background=0D111700&center=true&vCenter=true&repeat=true&width=800&height=70&lines=%F0%9F%8F%86+Ch%E1%BA%A1m+T%E1%BB%9Bi+%C4%90%E1%BB%89nh+Cao+Tr%E1%BA%A3i+Nghi%E1%BB%87m+Premium;%F0%9F%92%8E+B%E1%BB%A9t+Ph%C3%A1+Gi%E1%BB%9Bi+H%E1%BA%A1n+%E2%80%94+%C4%90%E1%BA%B3ng+C%E1%BA%A5p+Kh%C3%A1c+Bi%E1%BB%87t;%E2%9A%A1+350%2B+%E1%BB%A8ng+D%E1%BB%A5ng+%E2%80%A2+8+N%E1%BB%81n+T%E1%BA%A3ng+%E2%80%A2+Mi%E1%BB%85n+Ph%C3%AD+Tr%E1%BB%8Dn+%C4%90%E1%BB%9Di;%F0%9F%94%90+Kh%C3%B4ng+Jailbreak+%E2%80%A2+M%E1%BB%9F+Ngu%E1%BB%99n+M%E1%BB%9F+%E2%80%A2+T%E1%BB%91i+%C6%AFu+Tuy%E1%BB%87t+%C4%90%E1%BB%9D" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&duration=3500&pause=1200&color=00F0FF&background=0D111700&center=true&vCenter=true&repeat=true&width=800&height=70&lines=%F0%9F%8F%86+Ch%E1%BA%A1m+T%E1%BB%9Bi+%C4%90%E1%BB%89nh+Cao+Tr%E1%BA%A3i+Nghi%E1%BB%87m+Premium;%F0%9F%92%8E+B%E1%BB%A9t+Ph%C3%A1+Gi%E1%BB%9Bi+H%E1%BA%A1n+%E2%80%94+%C4%90%E1%BA%B3ng+C%E1%BA%A5p+Kh%C3%A1c+Bi%E1%BB%87t;%E2%9A%A1+350%2B+%E1%BB%A8ng+D%E1%BB%A5ng+%E2%80%A2+8+N%E1%BB%81n+T%E1%BA%A3ng+%E2%80%A2+Mi%E1%BB%85n+Ph%C3%AD+Tr%E1%BB%8Dn+%C4%90%E1%BB%9Di;%F0%9F%94%90+Kh%C3%B4ng+Jailbreak+%E2%80%A2+M%C3%A3+Ngu%E1%BB%93n+M%E1%BB%9F+%E2%80%A2+T%E1%BB%91i+%C6%AFu+Tuy%E1%BB%87t+%C4%90%E1%BB%91i" alt="Typing SVG" />
 </a>
 
 <br>
@@ -88,13 +88,29 @@
 &nbsp;
 <img src="https://img.shields.io/badge/%F0%9F%92%B0_MI%E1%BB%84N_PH%C3%8D_TR%E1%BB%8CN_%C4%90%E1%BB%9CI-0d0a1a?style=flat-square&labelColor=7b5ea7" alt=""/>
 &nbsp;
-<img src="https://img.shields.io/badge/%F0%9F%93%B2_1_%E1%BB%A8NG_D%E1%BB%A4NG_PROXY-0d0a1a?style=flat-square&labelcolor=FF007F" alt=""/>
+<img src="https://img.shields.io/badge/%F0%9F%93%B2_1_%E1%BB%A8NG_D%E1%BB%A4NG_PROXY-0d0a1a?style=flat-square&labelColor=FF007F" alt=""/>
 &nbsp;
 <img src="https://img.shields.io/badge/%F0%9F%8D%8E_iOS_15+-0d0a1a?style=flat-square&labelColor=462670" alt=""/>
 &nbsp;
 <img src="https://img.shields.io/badge/%F0%9F%94%92_M%C3%83_NGU%E1%BB%92N_M%E1%BB%9E_100%25-0d0a1a?style=flat-square&labelColor=2d1b4e" alt=""/>
 
 <br><br>
+
+<details>
+<summary>🌐 <b>English Quick Overview</b> (Click to expand)</summary>
+
+<br>
+
+**NguyenNgocAnhTu — Premium iOS Networking, AdBlock & Privacy Suite (`v3.2.7-apex`)**
+
+- **8 Supported iOS Proxy Clients:** Shadowrocket (Main & Dedicated), Surge, Loon, Quantumult X, Egern, Stash, and LanceX — 100% synchronized MITM hostnames & scripts.
+- **Privacy & AdBlock Rule-Sets:** Curated `Rules/*.list` for Ads, Tracking, Gambling, AI Proxy, Streaming Proxy, Gaming Direct, and VN Banking Direct — continuously audited by CI (`validate.py`).
+- **Open-Source & Zero Jailbreak:** Works natively on stock iOS 15+ devices with automated CI/CD verification.
+- **Support the Project:** If this suite saves you time, consider giving the repository a **Star** ⭐ or opening a topic in **Discussions**!
+
+</details>
+
+<br>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
@@ -128,7 +144,7 @@
 <table>
 <tr>
 <td align="center" width="16.6%">
-<img src="https://img.shields.io/badge/320+-c9a84c?style=flat-square&labelColor=0D1117" alt=""/><br>
+<img src="https://img.shields.io/badge/350+-c9a84c?style=flat-square&labelColor=0D1117" alt=""/><br>
 <b>📱 Ứng dụng</b><br>
 <sub>Hỗ trợ & cập nhật</sub>
 </td>
@@ -192,7 +208,7 @@
 | [`05`](#-nguyên-lý-hoạt-động) | 🧠 **Nguyên lý hoạt động** | Hiểu cách module vận hành |
 | [`06`](#-chọn-ứng-dụng-proxy) | 📥 **Chọn ứng dụng proxy** | So sánh 8 ứng dụng chi tiết |
 | [`07`](#-cách-sử-dụng--hướng-dẫn-cài-đặt-chi-tiết) | 📖 **Cách sử dụng & Cài đặt** | Từng bước cực kỳ chi tiết |
-| [`08`](#-danh-sách-68-ứng-dụng-hỗ-trợ) | 📱 **Danh sách 320+ ứng dụng** | Tất cả app được hỗ trợ |
+| [`08`](#-danh-sách-68-ứng-dụng-hỗ-trợ) | 📱 **Danh sách 350+ ứng dụng** | Tất cả app được hỗ trợ |
 | [`09`](#-locket-gold-dns--giữ-gold-vĩnh-viễn) | 🔒 **Locket Gold DNS** | Giữ Gold không cần proxy |
 | [`10`](#️-tuỳ-chỉnh-youtube-nâng-cao) | ⚙️ **Tuỳ chỉnh YouTube** | Đổi ngôn ngữ, ẩn nút |
 | [`11`](#-xử-lý-sự-cố--faq) | ❓ **Xử lý sự cố & FAQ** | Gặp lỗi? Xem đây |
@@ -439,7 +455,7 @@
 
 </div>
 
-> Hỗ trợ **7 ứng dụng proxy** phổ biến nhất: Shadowrocket, LanceX, Egern, Loon, Quantumult X, Stash, Surge. Dùng app nào cũng được.
+> Hỗ trợ **8 định dạng proxy** phổ biến nhất: Shadowrocket (Main & Dedicated), LanceX, Egern, Loon, Quantumult X, Stash, Surge. Dùng app nào cũng được.
 
 </td>
 <td width="50%" valign="top">
@@ -548,7 +564,7 @@
 | | Yêu cầu | Chi tiết | Bắt buộc? |
 |:---:|:---|:---|:---:|
 | 📱 | **Thiết bị** | iPhone hoặc iPad chạy **iOS 15** trở lên | ✅ Bắt buộc |
-| 🌐 | **Ứng dụng Proxy** | Mua 1 trong 7 ứng dụng proxy trên App Store | ✅ Bắt buộc |
+| 🌐 | **Ứng dụng Proxy** | Mua 1 trong 8 định dạng proxy trên App Store | ✅ Bắt buộc |
 | 🔑 | **Chứng chỉ MITM** | Cài đặt và tin cậy chứng chỉ trong iOS | ✅ Bắt buộc |
 | 🚫 | **Jailbreak** | **KHÔNG CẦN** — hoạt động trên máy gốc | ❌ Không cần |
 | 💰 | **Chi phí module** | **MIỄN PHÍ** hoàn toàn | 🆓 Miễn phí |
