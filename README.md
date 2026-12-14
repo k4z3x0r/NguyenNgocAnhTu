@@ -201,21 +201,21 @@
 
 | | Mục | Mô tả nhanh |
 |:---:|:---|:---|
-| [`01`](#-tính-năng-nổi-bật) | ✨ **Tính năng nổi bật** | Những gì module mang lại |
-| [`02`](#--tại-sao-chọn-premium-unlocker--) | 🔥 **Tại sao chọn chúng tôi** | 6 lý do đẳng cấp |
-| [`03`](#-cập-nhật-mới-nhất) | 🆕 **Cập nhật mới nhất** | Lịch sử thay đổi theo dòng thời gian |
-| [`04`](#️-yêu-cầu-trước-khi-cài) | 🛠️ **Yêu cầu trước khi cài** | Chuẩn bị trước khi bắt đầu |
-| [`05`](#-nguyên-lý-hoạt-động) | 🧠 **Nguyên lý hoạt động** | Hiểu cách module vận hành |
-| [`06`](#-chọn-ứng-dụng-proxy) | 📥 **Chọn ứng dụng proxy** | So sánh 8 ứng dụng chi tiết |
-| [`07`](#-cách-sử-dụng--hướng-dẫn-cài-đặt-chi-tiết) | 📖 **Cách sử dụng & Cài đặt** | Từng bước cực kỳ chi tiết |
-| [`08`](#-danh-sách-68-ứng-dụng-hỗ-trợ) | 📱 **Danh sách 350+ ứng dụng** | Tất cả app được hỗ trợ |
-| [`09`](#-locket-gold-dns--giữ-gold-vĩnh-viễn) | 🔒 **Locket Gold DNS** | Giữ Gold không cần proxy |
-| [`10`](#️-tuỳ-chỉnh-youtube-nâng-cao) | ⚙️ **Tuỳ chỉnh YouTube** | Đổi ngôn ngữ, ẩn nút |
-| [`11`](#-xử-lý-sự-cố--faq) | ❓ **Xử lý sự cố & FAQ** | Gặp lỗi? Xem đây |
-| [`12`](#-tác-giả--ghi-công) | 👑 **Tác giả & Ghi công** | Thông tin tác giả & cộng tác viên |
-| [`13`](#️-giấy-phép) | ⚖️ **Giấy phép** | AGPL-3.0 |
-| [`14`](#-đường-dẫn-hỗ-trợ) | 🔗 **Đường dẫn hỗ trợ** | Liên kết nhanh |
-| [`15`](#-cộng-đồng--đóng-góp) | 🤝 **Cộng đồng & Đóng góp** | Cách tham gia đóng góp |
+| [`01`](#tinh-nang-noi-bat) | ✨ **Tính năng nổi bật** | Những gì module mang lại |
+| [`02`](#tai-sao-chon) | 🔥 **Tại sao chọn chúng tôi** | 6 lý do đẳng cấp |
+| [`03`](#cap-nhat-moi-nhat) | 🆕 **Cập nhật mới nhất** | Lịch sử thay đổi theo dòng thời gian |
+| [`04`](#yeu-cau-cai-dat) | 🛠️ **Yêu cầu trước khi cài** | Chuẩn bị trước khi bắt đầu |
+| [`05`](#nguyen-ly-hoat-dong) | 🧠 **Nguyên lý hoạt động** | Hiểu cách module vận hành |
+| [`06`](#chon-ung-dung-proxy) | 📥 **Chọn ứng dụng proxy** | So sánh 8 ứng dụng chi tiết |
+| [`07`](#huong-dan-cai-dat) | 📖 **Cách sử dụng & Cài đặt** | Từng bước cực kỳ chi tiết |
+| [`08`](#danh-sach-ung-dung) | 📱 **Danh sách 350+ ứng dụng** | Tất cả app được hỗ trợ |
+| [`09`](#locket-gold-dns) | 🔒 **Locket Gold DNS** | Giữ Gold không cần proxy |
+| [`10`](#tuy-chinh-youtube) | ⚙️ **Tuỳ chỉnh YouTube** | Đổi ngôn ngữ, ẩn nút |
+| [`11`](#xu-ly-su-co-faq) | ❓ **Xử lý sự cố & FAQ** | Gặp lỗi? Xem đây |
+| [`12`](#tac-gia-ghi-cong) | 👑 **Tác giả & Ghi công** | Thông tin tác giả & cộng tác viên |
+| [`13`](#giay-phep) | ⚖️ **Giấy phép** | AGPL-3.0 |
+| [`14`](#duong-dan-ho-tro) | 🔗 **Đường dẫn hỗ trợ** | Liên kết nhanh |
+| [`15`](#cong-dong-dong-gop) | 🤝 **Cộng đồng & Đóng góp** | Cách tham gia đóng góp |
 
 </div>
 
@@ -229,6 +229,8 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%E2%9C%A8%20T%C3%8DNH%20N%C4%82NG%20N%E1%BB%94I%20B%E1%BA%ACT&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
+
+<a id="tinh-nang-noi-bat"></a>
 
 ## ✨ Tính năng nổi bật
 
@@ -387,6 +389,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%F0%9F%94%A5%20T%E1%BA%A0I%20SAO%20CH%E1%BB%8CN%20PREMIUM%20UNLOCKER&fontSize=18&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
 
+<a id="tai-sao-chon"></a>
+
 ## ✦ ── 🔥 Tại sao chọn Premium Unlocker? ── ✦
 
 <br>
@@ -483,6 +487,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%F0%9F%86%95%20C%E1%BA%ACP%20NH%E1%BA%ACT%20M%E1%BB%9AI%20NH%E1%BA%A4T&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
 
+<a id="cap-nhat-moi-nhat"></a>
+
 ## ✦ ── 🆕 Cập nhật mới nhất ── ✦
 
 <br>
@@ -553,6 +559,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%F0%9F%9B%A0%EF%B8%8F%20Y%C3%8AU%20C%E1%BA%A6U%20TR%C6%AF%E1%BB%9AC%20KHI%20C%C3%80I&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
 
+<a id="yeu-cau-cai-dat"></a>
+
 ## ✦ ── 🛠️ Yêu cầu trước khi cài ── ✦
 
 </div>
@@ -590,6 +598,8 @@
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%F0%9F%A7%A0%20NGUY%C3%8AN%20L%C3%9D%20HO%E1%BA%A0T%20%C4%90%E1%BB%98NG&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
+
+<a id="nguyen-ly-hoat-dong"></a>
 
 ## ✦ ── 🧠 Nguyên lý hoạt động ── ✦
 
@@ -707,6 +717,8 @@ graph TD
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%F0%9F%93%A5%20CH%E1%BB%8CN%20%E1%BB%A8NG%20D%E1%BB%A4NG%20PROXY&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
 
+<a id="chon-ung-dung-proxy"></a>
+
 ## ✦ ── 📥 Chọn ứng dụng proxy ── ✦
 
 <br>
@@ -812,6 +824,8 @@ graph TD
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%F0%9F%93%96%20H%C6%AF%E1%BB%9ANG%20D%E1%BA%AAN%20C%C3%80I%20%C4%90%E1%BA%B6T%20CHI%20TI%E1%BA%BET&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
+
+<a id="huong-dan-cai-dat"></a>
 
 ## ✦ ── 📖 Cách sử dụng & Hướng dẫn cài đặt chi tiết ── ✦
 
@@ -1095,7 +1109,9 @@ https://github.com/K4Z3X0R/NguyenNgocAnhTu/tree/master/Module
 
 <div align="center">
 
-## ✦ ── 📱 Danh sách 68+ ứng dụng hỗ trợ ── ✦
+<a id="danh-sach-ung-dung"></a>
+
+## ✦ ── 📱 Danh sách 350+ ứng dụng hỗ trợ ── ✦
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%F0%9F%93%B1%2068%2B%20%E1%BB%A8NG%20D%E1%BB%A4NG%20H%E1%BB%96%20TR%E1%BB%A2&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
 
@@ -1315,6 +1331,8 @@ https://github.com/K4Z3X0R/NguyenNgocAnhTu/tree/master/Module
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%F0%9F%94%92%20LOCKET%20GOLD%20DNS&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
 
+<a id="locket-gold-dns"></a>
+
 ## ✦ ── 🔒 Locket Gold DNS — Giữ Gold vĩnh viễn ── ✦
 
 </div>
@@ -1401,6 +1419,8 @@ https://github.com/K4Z3X0R/NguyenNgocAnhTu/tree/master/Module
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%E2%9A%99%EF%B8%8F%20TU%E1%BB%B2%20CH%E1%BB%88NH%20YOUTUBE%20N%C3%82NG%20CAO&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
+
+<a id="tuy-chinh-youtube"></a>
 
 ## ✦ ── ⚙️ Tuỳ chỉnh YouTube nâng cao ── ✦
 
@@ -1494,6 +1514,8 @@ https://github.com/K4Z3X0R/NguyenNgocAnhTu/tree/master/Module
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%E2%9D%93%20X%E1%BB%AC%20L%C3%9D%20S%E1%BB%B0%20C%E1%BB%90%20V%C3%80%20FAQ&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
+
+<a id="xu-ly-su-co-faq"></a>
 
 ## ✦ ── ❓ Xử lý sự cố & FAQ ── ✦
 
@@ -1609,6 +1631,8 @@ https://github.com/K4Z3X0R/NguyenNgocAnhTu/tree/master/Module
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%F0%9F%91%91%20T%C3%81C%20GI%E1%BA%A2%20V%C3%80%20GHI%20C%C3%94NG&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
 
+<a id="tac-gia-ghi-cong"></a>
+
 ## ✦ ── 👑 Tác giả & Ghi công ── ✦
 
 <br>
@@ -1644,6 +1668,8 @@ https://github.com/K4Z3X0R/NguyenNgocAnhTu/tree/master/Module
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%E2%9A%96%EF%B8%8F%20GI%E1%BA%A4Y%20PH%C3%89P&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
 
+<a id="giay-phep"></a>
+
 ## ✦ ── ⚖️ Giấy phép ── ✦
 
 </div>
@@ -1677,6 +1703,8 @@ https://github.com/K4Z3X0R/NguyenNgocAnhTu/tree/master/Module
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%F0%9F%94%97%20%C4%90%C6%AF%E1%BB%9CNG%20D%E1%BA%AAN%20H%E1%BB%96%20TR%E1%BB%A2&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
 
+<a id="duong-dan-ho-tro"></a>
+
 ## ✦ ── 🔗 Đường dẫn hỗ trợ ── ✦
 
 </div>
@@ -1707,6 +1735,8 @@ https://github.com/K4Z3X0R/NguyenNgocAnhTu/tree/master/Module
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%F0%9F%A4%9D%20C%E1%BB%98NG%20%C4%90%E1%BB%92NG%20V%C3%80%20%C4%90%C3%93NG%20G%C3%93P&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
+
+<a id="cong-dong-dong-gop"></a>
 
 ## ✦ ── 🤝 Cộng đồng & Đóng góp ── ✦
 
