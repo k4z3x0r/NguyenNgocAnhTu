@@ -2,13 +2,13 @@
 
 Bộ quy tắc định tuyến, bảo mật & chặn quảng cáo chuẩn hóa cho **8 nền tảng proxy iOS** (**Shadowrocket Main & Dedicated, Surge, Loon, LanceX, Stash, Egern & Quantumult X**) — được kiểm định tự động 100% qua CI (`validate.py` & sinkhole-safety checks, 0 dòng trùng, 0 xung đột chéo).
 
-> 🌐 **English Summary:** Curated, CI-verified iOS networking, ad-blocking, anti-tracking, and smart routing rule-sets (`1,115` active rules across `9` lists) compatible with Shadowrocket, Surge, Loon, Quantumult X, Egern, Stash, and LanceX.
+> 🌐 **English Summary:** Curated, CI-verified iOS networking, ad-blocking, anti-tracking, and smart routing rule-sets (`1,145` active rules across `9` lists) compatible with Shadowrocket, Surge, Loon, Quantumult X, Egern, Stash, and LanceX.
 
-## 📋 Danh Sách Rule-Sets (9 Files • 1,115 Active Rules)
+## 📋 Danh Sách Rule-Sets (9 Files • 1,145 Active Rules)
 
 | File | Policy khuyến nghị | Số rule | Mô tả chi tiết | Raw URL |
 | :--- | :---: | :---: | :--- | :---: |
-| `Ads.list` | `REJECT` | `314` | Chặn quảng cáo rác, pop-up & mạng quảng cáo Việt Nam/Quốc tế (đồng bộ chuẩn sạch từ `bigdargon/hostsVN`, không làm hỏng Facebook/Messenger). | [Raw](https://raw.githubusercontent.com/K4Z3X0R/NguyenNgocAnhTu/master/Rules/Ads.list) |
+| `Ads.list` | `REJECT` | `344` | Chặn quảng cáo rác, pop-up & mạng quảng cáo Việt Nam/Quốc tế (đồng bộ chuẩn sạch từ `bigdargon/hostsVN`, không làm hỏng Facebook/Messenger). | [Raw](https://raw.githubusercontent.com/K4Z3X0R/NguyenNgocAnhTu/master/Rules/Ads.list) |
 | `Tracking.list` | `REJECT` | `93` | Chặn theo dõi/telemetry (`sentry.io`, analytics ngầm) mà **không** chặn nhầm Firebase (`firebaseinstallations`/`firebaseio`), Deep Link (`app.link`/`branch.io`) hay Push Notification. | [Raw](https://raw.githubusercontent.com/K4Z3X0R/NguyenNgocAnhTu/master/Rules/Tracking.list) |
 | `Gambling.list` | `REJECT` | `203` | Lá chắn chặn trang cá độ, cờ bạc & lừa đảo trực tuyến. | [Raw](https://raw.githubusercontent.com/K4Z3X0R/NguyenNgocAnhTu/master/Rules/Gambling.list) |
 | `Banking_VN.list` | `DIRECT` | `80` | `DIRECT` 100% cho toàn bộ ngân hàng, ví điện tử & cổng thanh toán Việt Nam (tránh lỗi xác thực IP khi bật VPN/Proxy). | [Raw](https://raw.githubusercontent.com/K4Z3X0R/NguyenNgocAnhTu/master/Rules/Banking_VN.list) |
