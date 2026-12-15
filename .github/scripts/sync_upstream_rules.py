@@ -100,6 +100,45 @@ def update_counts() -> None:
     path.write_text(text, encoding="utf-8", newline="\n")
 
 
+HEADER = "# --- Auto-Synced Upstream Threat & Ad Domains ---"
+
+
+def read_protected() -> set[str]:
+    guard = set()
+    for name in ("Banking_VN.list", "Direct.list", "Gaming_Direct.list"):
+        path = RULES_DIR / name
+        items = load_list_domains(path)
+        if not items:
+            raise ValueError(f"Danh sách bảo vệ trống hoặc thiếu: {name}")
+        guard.update(items)
+    for raw in (RULES_DIR / "sync-exceptions.txt").read_text(encoding="utf-8").splitlines():
+        name = raw.partition("#")[0].strip().lower()
+        if name:
+            if validated_sinkhole_domains([name]) != [name]:
+                raise ValueError(f"Ngoại lệ không hợp lệ: {name}")
+            guard.add(name)
+    return guard
+
+
+def overlaps(domain: str, protected: set[str]) -> bool:
+    return any(domain == p or domain.endswith("." + p) or p.endswith("." + domain)
+               for p in protected)
+
+
+def check_synced() -> None:
+    protected = read_protected()
+    text = (RULES_DIR / "Ads.list").read_text(encoding="utf-8")
+    if text.count(HEADER) > 1:
+        raise ValueError("Tiêu đề đồng bộ bị lặp")
+    for line in text.partition(HEADER)[2].splitlines():
+        if line.strip() and not line.lstrip().startswith("#"):
+            parts = [part.strip().lower() for part in line.split(",")]
+            if len(parts) != 2 or parts[0] != "domain-suffix" or validated_sinkhole_domains(parts[1:]) != parts[1:]:
+                raise ValueError(f"Quy tắc đồng bộ sai định dạng: {line}")
+            if overlaps(parts[1], protected):
+                raise ValueError(f"Quy tắc đồng bộ trùng vùng được bảo vệ: {line}")
+
+
 def sync_rules(dry_run: bool = False) -> int:
     ads_file = RULES_DIR / "Ads.list"
     if not ads_file.exists():
@@ -107,7 +146,8 @@ def sync_rules(dry_run: bool = False) -> int:
         return 1
 
     existing_domains = load_list_domains(ads_file)
-    protected_domains = load_list_domains(RULES_DIR / "Banking_VN.list") | load_list_domains(RULES_DIR / "Direct.list") | load_list_domains(RULES_DIR / "Gaming_Direct.list")
+    protected_domains = read_protected()
+    check_synced()
 
     print(f"📊 Hiện tại có {len(existing_domains)} tên miền trong Rules/Ads.list ({len(protected_domains)} tên miền bảo vệ).")
 
@@ -118,7 +158,7 @@ def sync_rules(dry_run: bool = False) -> int:
             raise ValueError("Nguồn không có tên miền hợp lệ")
         safe_new = {
             d for d in (upstream_domains - existing_domains)
-            if d not in protected_domains and not any(d.endswith("." + p) or p.endswith("." + d) for p in protected_domains)
+            if not overlaps(d, protected_domains)
         }
         print(f"  → Nguồn {name}: {len(safe_new)} tên miền mới hợp lệ.")
         all_new_domains.update(safe_new)
@@ -136,11 +176,11 @@ def sync_rules(dry_run: bool = False) -> int:
     sample_to_add = sorted(all_new_domains)[:30]
     new_entries = [f"DOMAIN-SUFFIX,{d}" for d in sample_to_add]
 
-    with open(ads_file, "a", encoding="utf-8") as f:
-        f.write("\n# --- Auto-Synced Upstream Threat & Ad Domains ---\n")
-        for entry in new_entries:
-            f.write(entry + "\n")
-
+    text = ads_file.read_text(encoding="utf-8").rstrip()
+    if HEADER not in text:
+        text += "\n\n" + HEADER
+    ads_file.write_text(text + "\n" + "\n".join(new_entries) + "\n", encoding="utf-8", newline="\n")
+    check_synced()
     update_counts()
     print(f"✅ Đã ghi thành công {len(new_entries)} quy tắc mới vào {ads_file.name}.")
     return 0

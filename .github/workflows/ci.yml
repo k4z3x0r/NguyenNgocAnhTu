@@ -54,4 +54,6 @@ jobs:
         run: node .github/scripts/test_security_defenses.js
 
       - name: Run Full Module & Rules Validation
-        run: python .github/scripts/validate.py
+        run: |
+          python .github/scripts/validate.py
+          python .github/scripts/test_sync_rules.py

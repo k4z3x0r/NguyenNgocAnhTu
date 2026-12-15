@@ -1,0 +1,7 @@
+# Mỗi dòng ghi một tên miền cần giữ, không kèm giao thức hay ký tự đại diện.
+# Đồng bộ bỏ qua cả tên miền cha và tên miền con của ngoại lệ.
+# Nếu quy tắc cũ chặn nhầm, xóa nó khỏi Ads.list và cập nhật số đếm cùng lúc.
+apple.com
+google.com
+facebook.com
+zalo.me
