@@ -15,24 +15,24 @@ permissions:
   contents: write
   pull-requests: write
 
+concurrency:
+  group: weekly-upstream-rules
+  cancel-in-progress: false
+
 jobs:
   sync:
     name: Sync Threat & Ad Rules
     runs-on: ubuntu-latest
+    if: github.ref == 'refs/heads/master'
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: '3.12'
-
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
-        with:
-          node-version: '20'
 
       - name: Run Upstream Rules Sync
         run: |
@@ -55,24 +55,28 @@ jobs:
             exit 0
           fi
 
+          set -euo pipefail
           STAMP=$(date -u +"%Y%m%d")
           BRANCH="chore/auto-sync-rules-${STAMP}"
-
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git checkout -b "$BRANCH"
-          git add Rules/
-          git commit -m "chore(rules): weekly upstream rules sync (${STAMP})"
-          git push -u origin "$BRANCH" --force
-
-          EXISTING_PR=$(gh pr list --head "$BRANCH" --state open --json url --jq '.[0].url')
-          if [ -z "$EXISTING_PR" ]; then
-            gh pr create \
-              --base master \
-              --head "$BRANCH" \
-              --title "chore(rules): weekly upstream rules sync (${STAMP})" \
-              --body "## Summary\n- Automatically synced new validated upstream threat & ad domains into \`Rules/Ads.list\`.\n- Passed \`python .github/scripts/validate.py\` (0 duplicates, 100% sinkhole-safe, protected VN banking & direct domains).\n\nReview and merge when ready!"
+          if git ls-remote --exit-code --heads origin "refs/heads/$BRANCH" >/dev/null; then
+            git fetch origin "$BRANCH"
+            if ! git diff --quiet FETCH_HEAD -- Rules/; then
+              echo "::error::Nhánh đã có thay đổi khác. Giữ nguyên nhánh để rà soát."
+              exit 1
+            fi
           else
-            echo "Updated existing open PR: $EXISTING_PR"
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git checkout -b "$BRANCH"
+            git add -- Rules/Ads.list Rules/README.md
+            git commit -m "chore(rules): weekly upstream rules sync ($STAMP)"
+            git push origin "HEAD:refs/heads/$BRANCH"
+          fi
+          EXISTING=$(gh pr list --base master --head "$BRANCH" --state all --json url --jq '.[0].url')
+          if [ -z "$EXISTING" ]; then
+            gh pr create --base master --head "$BRANCH" \
+              --title "chore(rules): cập nhật danh sách tên miền ($STAMP)" \
+              --body 'Đã lọc trùng, kiểm tra các danh sách chuyển tiếp trực tiếp và chạy validate.py. Cần rà soát các tên miền trước khi hợp nhất.'
+          else
+            echo "Đã có PR $EXISTING"
           fi

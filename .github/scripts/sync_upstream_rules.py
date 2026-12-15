@@ -6,6 +6,8 @@ Sử dụng sinkhole_safety.validated_sinkhole_domains() và đối chiếu Bank
 
 from __future__ import annotations
 import argparse
+import re
+import ipaddress
 import sys
 import urllib.request
 from pathlib import Path
@@ -23,7 +25,7 @@ _SINKHOLE_NEVER_BLOCK = {
 
 
 def validated_sinkhole_domains(domains) -> list[str]:
-    validated = []
+    validated = set()
     for raw in domains:
         domain = str(raw).strip(".").lower()
         labels = domain.split(".") if domain else []
@@ -31,9 +33,13 @@ def validated_sinkhole_domains(domains) -> list[str]:
                 any(not label or len(label) > 63 or label.startswith("-") or label.endswith("-")
                     for label in labels)):
             continue
-        if domain not in validated:
-            validated.append(domain)
-    return validated
+        if len(domain) > 253 or not re.fullmatch(r"[a-z0-9.-]+", domain):
+            continue
+        try:
+            ipaddress.ip_address(domain)
+        except ValueError:
+            validated.add(domain)
+    return sorted(validated)
 
 RULES_DIR = ROOT / "Rules"
 
@@ -59,12 +65,12 @@ def load_list_domains(path: Path) -> set[str]:
 def fetch_domains(url: str, timeout: int = 15) -> set[str]:
     print(f"📥 Đang tải dữ liệu từ {url}...")
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "NguyenNgocAnhTu-Sync/3.2.6"})
+        req = urllib.request.Request(url, headers={"User-Agent": "NguyenNgocAnhTu-Sync/3.2.7"})
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             content = resp.read().decode("utf-8", errors="ignore")
             raw = []
             for line in content.splitlines():
-                line = line.strip()
+                line = line.partition("#")[0].strip()
                 if not line or line.startswith("#"):
                     continue
                 parts = line.split()
@@ -76,7 +82,22 @@ def fetch_domains(url: str, timeout: int = 15) -> set[str]:
             return safe
     except Exception as e:
         print(f"  ⚠️ Không thể tải {url}: {e}")
-        return set()
+        raise
+
+
+def update_counts() -> None:
+    counts = {p.name: sum(bool(line.strip()) and not line.lstrip().startswith("#")
+                          for line in p.read_text(encoding="utf-8").splitlines())
+              for p in RULES_DIR.glob("*.list")}
+    path = RULES_DIR / "README.md"
+    text = path.read_text(encoding="utf-8")
+    for name, count in counts.items():
+        text, n = re.subn(r"(?m)^(\| `" + re.escape(name) + r"` \| [^|]+ \| `)\d+",
+                          lambda m: m[1] + str(count), text)
+        if n != 1:
+            raise ValueError(name)
+    text = re.sub(r"(?i)[0-9,]+(?=`? active rules)", f"{sum(counts.values()):,}", text)
+    path.write_text(text, encoding="utf-8", newline="\n")
 
 
 def sync_rules(dry_run: bool = False) -> int:
@@ -86,16 +107,18 @@ def sync_rules(dry_run: bool = False) -> int:
         return 1
 
     existing_domains = load_list_domains(ads_file)
-    protected_domains = load_list_domains(RULES_DIR / "Banking_VN.list") | load_list_domains(RULES_DIR / "Direct.list")
+    protected_domains = load_list_domains(RULES_DIR / "Banking_VN.list") | load_list_domains(RULES_DIR / "Direct.list") | load_list_domains(RULES_DIR / "Gaming_Direct.list")
 
     print(f"📊 Hiện tại có {len(existing_domains)} tên miền trong Rules/Ads.list ({len(protected_domains)} tên miền bảo vệ).")
 
     all_new_domains: set[str] = set()
     for name, url in SOURCES:
         upstream_domains = fetch_domains(url)
+        if not upstream_domains:
+            raise ValueError("Nguồn không có tên miền hợp lệ")
         safe_new = {
             d for d in (upstream_domains - existing_domains)
-            if d not in protected_domains and not any(d.endswith("." + p) for p in protected_domains)
+            if d not in protected_domains and not any(d.endswith("." + p) or p.endswith("." + d) for p in protected_domains)
         }
         print(f"  → Nguồn {name}: {len(safe_new)} tên miền mới hợp lệ.")
         all_new_domains.update(safe_new)
@@ -118,6 +141,7 @@ def sync_rules(dry_run: bool = False) -> int:
         for entry in new_entries:
             f.write(entry + "\n")
 
+    update_counts()
     print(f"✅ Đã ghi thành công {len(new_entries)} quy tắc mới vào {ads_file.name}.")
     return 0
 
