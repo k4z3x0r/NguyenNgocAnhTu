@@ -479,9 +479,7 @@ if (typeof $response === "undefined" || $response === null) {
     Object.assign(obj.entries, {
 
         android_photo_quality_balance: "balanced",
-        android_upload_use_webp_thumbnail: "true",
         photo_quality_balance: "balanced",
-        upload_use_webp_thumbnail: "true",
         year_of_the_horse_icon_enabled: "true",
 
         history_ads_mode: "off",
@@ -668,11 +666,6 @@ if (typeof $response === "undefined" || $response === null) {
         camera_microphone_enabled: "true",
         audio_session_deactivation_enabled: "true",
         zoom_enabled: "true",
-        upload_main: "false",
-        upload_main_image_quality: "1.0",
-        upload_main_image_size: "2160",
-        upload_thumbnail_image_quality: "1.0",
-        upload_thumbnail_image_size: "1080",
         camera_hdr_enabled: "true",
         camera_stabilization_enabled: "true",
         video_stabilization_enabled: "true",
@@ -1062,28 +1055,11 @@ if (typeof $response === "undefined" || $response === null) {
     // 7. HỆ THỐNG, CACHE & STORAGE CDN (TỐI ƯU CỰC HẠN & CROSS-PLATFORM)
     // ============================================================
     Object.assign(obj.entries, {
-        cdn_domain_replacements: JSON.stringify({
-            "firebasestorage.googleapis.com": "cdn.locketcamera.com"
-        }),
-        cdn_domain_replacements_video: "true",
-        storage_bucket: "gs://locket-img",
-        storage_bucket_video: "gs://locket-video",
-        image_cache_max_age_sec: "157680000", // 5 năm cache
-        image_cache_max_size: "500000000",    // 500 MB
-        history_cache_age_days: "1000",
-        user_cache_max_age_sec: "691200",
-        friends_cache_max_age_sec: "2592000",
-        image_fetch_cache: "true",
-        image_cache_use_shared: "true",
-        use_doc_dir_for_image_cache: "true",
+        // Giữ đích gửi, thời hạn lưu ảnh và lịch chạy nền của ứng dụng.
         efficient_history_cache_invalidation: "true",
         timestamp_based_history_fetches: "true",
         get_latest_moment_v2: "true",
         fetch_users_from_cloud_function: "true",
-        refresh_interval: "30",
-        widget_auto_refresh_sec: "15",
-        widget_background_fetch_interval: "15",
-        fast_widget_update: "true",
         firestore_refresh_v2: "true",
         firestore_refresh_v3: "true",
         keychain_access_retries: "true",

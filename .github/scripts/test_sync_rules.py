@@ -4,6 +4,7 @@ from pathlib import Path
 from unittest.mock import patch
 
 import sync_upstream_rules as sync
+import audit_routes as audit
 
 
 class RulesTest(unittest.TestCase):
@@ -15,6 +16,20 @@ class RulesTest(unittest.TestCase):
         for domain in ("bank.vn", "pay.bank.vn", "m.pay.bank.vn"):
             self.assertTrue(sync.overlaps(domain, guard))
         self.assertFalse(sync.overlaps("repay.bank.vn", guard))
+
+    def test_route_boundaries(self):
+        suffix = ("DOMAIN-SUFFIX", "example.org")
+        self.assertTrue(audit.matches("Upload.Example.Org.", suffix))
+        self.assertFalse(audit.matches("notexample.org", suffix))
+        self.assertFalse(audit.matches("example.org.test", suffix))
+        self.assertFalse(audit.matches("a.example.org", ("DOMAIN", "example.org")))
+        self.assertTrue(audit.matches("upload.example.org", ("DOMAIN-KEYWORD", "upload")))
+
+    def test_blocked_upload_is_detected(self):
+        blocked = {"Ads": [("DOMAIN-SUFFIX", "googleapis.com")]}
+        result = audit.conflicts(audit.UPLOAD, blocked)
+        self.assertIn("firebasestorage.googleapis.com", [item[0] for item in result])
+        self.assertNotIn("cdn.locketcamera.com", [item[0] for item in result])
 
     def test_repeat_sync(self):
         with tempfile.TemporaryDirectory() as temp, patch.object(sync, "RULES_DIR", Path(temp)):

@@ -73,11 +73,14 @@ test('Locket: Video 60.0s chuẩn tuyệt đối (toàn bộ 15 cờ thời lư�
   assert.strictEqual(obj.entries.gold_max_duration, '60.0');
 });
 
-test('Locket: 4K Ultra HD Upload & 0.9 Mbps Quality Boost', () => {
+test('Locket giữ cấu hình ảnh mặc định nếu máy chủ không chỉ định', () => {
   const obj = JSON.parse(locketRes.body);
-  assert.strictEqual(obj.entries.upload_main_image_size, '2160', 'Ảnh chính phải upload chuẩn 4K (2160p)');
-  assert.strictEqual(obj.entries.upload_thumbnail_image_size, '1080', 'Thumbnail phải là 1080p');
-  assert.strictEqual(obj.entries.upload_main_image_quality, '1.0', 'Chất lượng nén ảnh phải là 1.0 (lossless)');
+  for (const key of ['upload_main', 'upload_main_image_size', 'upload_main_image_quality',
+    'upload_thumbnail_image_size', 'upload_thumbnail_image_quality', 'upload_use_webp_thumbnail',
+    'storage_bucket', 'storage_bucket_video', 'cdn_domain_replacements', 'cdn_domain_replacements_video',
+    'image_cache_max_age_sec', 'image_cache_max_size', 'widget_auto_refresh_sec']) {
+    assert(!Object.prototype.hasOwnProperty.call(obj.entries, key), key);
+  }
   assert.strictEqual(obj.entries.video_quality_mbps, '0.9', 'Bitrate video phải đạt 0.9 Mbps');
 });
 
@@ -114,13 +117,21 @@ test('Locket: Danh sách 7 khung viền VIP (widget_frames_config) chuẩn xác'
   assert(styleIds.includes('midautumn_festival'), 'Thiếu khung Trung Thu');
 });
 
-test('Locket: CDN Domain Replacement & 5 Năm Cache Tối Ưu', () => {
-  const obj = JSON.parse(locketRes.body);
-  const cdn = JSON.parse(obj.entries.cdn_domain_replacements);
-  assert.strictEqual(cdn['firebasestorage.googleapis.com'], 'cdn.locketcamera.com');
-  assert.strictEqual(obj.entries.image_cache_max_age_sec, '157680000', 'Cache ảnh phải là 5 năm (157680000s)');
-  assert.strictEqual(obj.entries.image_cache_max_size, '500000000', 'Bộ nhớ cache ảnh phải là 500MB');
-  assert.strictEqual(obj.entries.widget_auto_refresh_sec, '15', 'Widget phải tự refresh mỗi 15s');
+test('Locket giữ nguyên đích gửi, kích thước ảnh và thời hạn lưu do máy chủ cung cấp', () => {
+  const entries = {
+    upload_main: 'true', upload_main_image_size: '1024', upload_main_image_quality: '0.75',
+    upload_thumbnail_image_size: '320', upload_thumbnail_image_quality: '0.6',
+    upload_use_webp_thumbnail: 'false', storage_bucket: 'gs://example-images',
+    storage_bucket_video: 'gs://example-videos', cdn_domain_replacements: '{}',
+    cdn_domain_replacements_video: 'false', image_cache_max_age_sec: '3600',
+    image_cache_max_size: '2048', widget_auto_refresh_sec: '1800'
+  };
+  let result;
+  locketFn({ url: 'https://firebaseremoteconfig.googleapis.com/v1/projects/locket-4252a/namespaces/firebase:fetch',
+    headers: { 'User-Agent': 'Locket/1.144.0' } },
+    { status: 200, body: JSON.stringify({ state: 'UPDATE', entries }) },
+    value => { result = JSON.parse(value.body).entries; });
+  for (const [key, value] of Object.entries(entries)) assert.strictEqual(result[key], value, key);
 });
 
 test('Locket: Unlimited Friends & Global Reach (Bypass giới hạn kết bạn)', () => {
