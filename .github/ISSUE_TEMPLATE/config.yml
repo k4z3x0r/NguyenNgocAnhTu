@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Hỏi đáp & Hỗ trợ cài đặt (Q&A Discussions)
+    url: https://github.com/k4z3x0r/NguyenNgocAnhTu/discussions/categories/q-a
+    about: Đặt câu hỏi về cách cài module, cấu hình MITM, DNS Profile hoặc xử lý sự cố để được cộng đồng và tác giả giải đáp.
+  - name: 🔒 Báo cáo lỗ hổng bảo mật riêng tư
+    url: https://github.com/k4z3x0r/NguyenNgocAnhTu/security/advisories/new
+    about: Gửi báo cáo riêng tư nếu bạn phát hiện vấn đề bảo mật hoặc rò rỉ dữ liệu.
