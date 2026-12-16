@@ -1,242 +1,28 @@
-<div align="center">
+![Mạng iOS](.github/brand/banner.png)
 
-<!-- HEADER -->
+# Cấu hình mạng và quy tắc DNS cho iOS
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:20003B&height=320&section=header&text=%20%E2%9A%A1%20PREMIUM%20UNLOCKER%20&fontSize=60&fontColor=FFFFFF&animation=twinkling&fontAlignY=35&desc=%E2%9C%A8%20Tinh%20Hoa%20M%E1%BB%9F%20Kho%C3%A1%20Premium%20%E2%80%A2%20350%2B%20%E1%BB%A8ng%20D%E1%BB%A5ng%20%E2%80%A2%208%20N%E1%BB%81n%20T%E1%BA%A3ng%20%E2%80%A2%20iOS%2015%2B&descAlignY=55&descSize=20&descColor=00F0FF&stroke=00F0FF&strokeWidth=2"/>
+[Tra cứu quy tắc](https://k4z3x0r.github.io/#ios) · [Lộ trình](ROADMAP.md) · [Tài liệu](https://k4z3x0r.github.io/#docs)
 
-<br>
+Tra cứu các bộ quy tắc mạng và mô-đun cho Shadowrocket, Loon, Surge, Quantumult X và các ứng dụng proxy khác trên iOS.
 
-<br>
+## Bắt đầu từ đâu?
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+- **Chỉ cần quy tắc DNS** · Xem [danh mục quy tắc](Rules/README.md) trước khi chọn một mô-đun đầy đủ.
+- **Đã có ứng dụng proxy** · Kiểm tra [yêu cầu cài đặt](#yeu-cau-cai-dat) và [định dạng tương thích](#chon-ung-dung-proxy).
+- **Gặp sự cố** · Đọc [câu hỏi thường gặp](#xu-ly-su-co-faq) hoặc [hướng dẫn báo cáo bảo mật](SECURITY.md).
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=14&duration=4000&pause=1000&color=7B5EA7&center=true&vCenter=true&repeat=true&width=500&height=25&lines=%E2%97%88+UNLOCK+%E2%80%A2+ELEVATE+%E2%80%A2+EXPERIENCE+%E2%80%A2+PREMIUM+%E2%97%88" alt="brand" />
+> Một số mô-đun yêu cầu chứng chỉ để đọc lưu lượng HTTPS. Hãy xem phạm vi tên miền, quyền truy cập và mã nguồn trước khi bật. Không gửi khóa riêng, cookie hoặc nhật ký chưa che thông tin cá nhân khi báo lỗi.
 
-<br><br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<a href="https://github.com/K4Z3X0R/NguyenNgocAnhTu">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=3000&pause=500&color=00FF00&background=00000000&center=false&vCenter=true&repeat=true&width=450&height=100&lines=%5B+%2B+%5D+Initializing+Premium+Unlocker+v3.2.7-apex...;%5B+%2B+%5D+Bypassing+security+checks+and+receipts...;%5B+%2B+%5D+Injecting+premium+payload+via+MITM...;%5B+%2B+%5D+Success!+350%2B+Applications+Unlocked." alt="Terminal Simulation" />
-</a>
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<a href="https://github.com/K4Z3X0R/NguyenNgocAnhTu">
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=26&duration=3500&pause=1200&color=00F0FF&background=0D111700&center=true&vCenter=true&repeat=true&width=800&height=70&lines=%F0%9F%8F%86+Ch%E1%BA%A1m+T%E1%BB%9Bi+%C4%90%E1%BB%89nh+Cao+Tr%E1%BA%A3i+Nghi%E1%BB%87m+Premium;%F0%9F%92%8E+B%E1%BB%A9t+Ph%C3%A1+Gi%E1%BB%9Bi+H%E1%BA%A1n+%E2%80%94+%C4%90%E1%BA%B3ng+C%E1%BA%A5p+Kh%C3%A1c+Bi%E1%BB%87t;%E2%9A%A1+350%2B+%E1%BB%A8ng+D%E1%BB%A5ng+%E2%80%A2+8+N%E1%BB%81n+T%E1%BA%A3ng+%E2%80%A2+Mi%E1%BB%85n+Ph%C3%AD+Tr%E1%BB%8Dn+%C4%90%E1%BB%9Di;%F0%9F%94%90+Kh%C3%B4ng+Jailbreak+%E2%80%A2+M%C3%A3+Ngu%E1%BB%93n+M%E1%BB%9F+%E2%80%A2+T%E1%BB%91i+%C6%AFu+Tuy%E1%BB%87t+%C4%90%E1%BB%91i" alt="Typing SVG" />
-</a>
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
-</picture>
-
-<br><br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<!-- HÀNG 1 — THÔNG TIN DỰ ÁN -->
-<a href="https://github.com/K4Z3X0R/NguyenNgocAnhTu/releases"><img src="https://img.shields.io/badge/%E2%9A%A1_PHI%C3%8AN_B%E1%BA%A2N-v3.2.7--apex-00F0FF?style=for-the-badge&labelColor=0D1117" alt="version"/></a>
-&nbsp;
-<a href="https://nguyenngocanhtu.duckdns.org/"><img src="https://img.shields.io/badge/%F0%9F%8C%90_WEB_PORTAL-ONLINE_2099-FFD700?style=for-the-badge&logo=safari&logoColor=0D1117&labelColor=0D1117" alt="web-portal"/></a>
-&nbsp;
-<a href="https://github.com/K4Z3X0R/NguyenNgocAnhTu/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/K4Z3X0R/NguyenNgocAnhTu/ci.yml?branch=master&style=for-the-badge&logo=githubactions&logoColor=00F0FF&label=%E2%9C%85+CI+TESTS&color=00FF88&labelColor=0D1117" alt="ci"/></a>
-&nbsp;
-<a href="https://github.com/K4Z3X0R/NguyenNgocAnhTu/blob/master/LICENSE"><img src="https://img.shields.io/badge/%F0%9F%93%9C_GI%E1%BA%A4Y_PH%C3%89P-AGPL--3.0-FF007F?style=for-the-badge&labelColor=0D1117" alt="license"/></a>
-&nbsp;
-<a href="https://github.com/K4Z3X0R/NguyenNgocAnhTu"><img src="https://img.shields.io/github/repo-size/K4Z3X0R/NguyenNgocAnhTu?style=for-the-badge&logo=github&logoColor=00F0FF&label=%F0%9F%93%A6+DUNG+L%C6%AF%E1%BB%A2NG&color=FF007F&labelColor=0D1117" alt="size"/></a>
-&nbsp;
-<a href="https://github.com/K4Z3X0R/NguyenNgocAnhTu"><img src="https://img.shields.io/badge/%F0%9F%8D%8E_N%E1%BB%80N_T%E1%BA%A2NG-iOS_15+-8A2BE2?style=for-the-badge&labelColor=0D1117" alt="platform"/></a>
-
-<br><br>
-
-<!-- HÀNG 2 — TRẠNG THÁI ĐỘNG -->
-<a href="https://github.com/K4Z3X0R/NguyenNgocAnhTu"><img src="https://img.shields.io/github/last-commit/K4Z3X0R/NguyenNgocAnhTu?style=for-the-badge&logo=github&logoColor=00F0FF&label=%F0%9F%95%90+C%E1%BA%ACP+NH%E1%BA%ACT&color=c9a84c&labelColor=0D1117" alt="last-commit"/></a>
-&nbsp;
-<a href="https://github.com/K4Z3X0R/NguyenNgocAnhTu/stargazers"><img src="https://img.shields.io/github/stars/K4Z3X0R/NguyenNgocAnhTu?style=for-the-badge&logo=github&logoColor=00F0FF&label=%E2%AD%90+STARS&color=c9a84c&labelColor=0D1117" alt="stars"/></a>
-&nbsp;
-<a href="https://github.com/K4Z3X0R/NguyenNgocAnhTu/network"><img src="https://img.shields.io/github/forks/K4Z3X0R/NguyenNgocAnhTu?style=for-the-badge&logo=github&logoColor=7b5ea7&label=%F0%9F%8D%B4+FORKS&color=7b5ea7&labelColor=0D1117" alt="forks"/></a>
-&nbsp;
-<a href="https://github.com/K4Z3X0R/NguyenNgocAnhTu/issues"><img src="https://img.shields.io/github/issues/K4Z3X0R/NguyenNgocAnhTu?style=for-the-badge&logo=github&logoColor=e8d5b0&label=%F0%9F%90%9B+ISSUES&color=462670&labelColor=0D1117" alt="issues"/></a>
-
-<br><br>
-
-<!-- HÀNG 3 — LIÊN KẾT XÃ HỘI -->
-<a href="https://www.facebook.com/NguyenNgocAnhTu.VN"><img src="https://img.shields.io/badge/%F0%9F%92%AC_Facebook-C%E1%BB%99ng_%C4%90%E1%BB%93ng-5b3a8c?style=for-the-badge&logo=facebook&logoColor=white&labelColor=0D1117" alt="facebook"/></a>
-&nbsp;
-<a href="https://github.com/K4Z3X0R"><img src="https://img.shields.io/badge/%F0%9F%91%A4_T%C3%A1c_Gi%E1%BA%A3-K4Z3X0R-00F0FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="author"/></a>
-&nbsp;
-<a href="https://github.com/K4Z3X0R/NguyenNgocAnhTu/issues"><img src="https://img.shields.io/badge/%F0%9F%A4%9D_%C4%90%C3%B3ng_G%C3%B3p-Issues-FF007F?style=for-the-badge&logo=opensourceinitiative&logoColor=white&labelColor=0D1117" alt="contributing"/></a>
-&nbsp;
-<img src="https://komarev.com/ghpvc/?username=K4Z3X0R-NguyenNgocAnhTu&style=for-the-badge&color=7b5ea7&labelColor=0D1117&label=%F0%9F%91%80+L%C6%AF%E1%BB%A2T+XEM" alt="views"/>
-
-<br><br>
-
-<!-- HÀNG 4 — HIGHLIGHT CAPSULE -->
-<img src="https://img.shields.io/badge/%F0%9F%94%93_KH%C3%94NG_JAILBREAK-0d0a1a?style=flat-square&labelColor=c9a84c" alt=""/>
-&nbsp;
-<img src="https://img.shields.io/badge/%F0%9F%92%B0_MI%E1%BB%84N_PH%C3%8D_TR%E1%BB%8CN_%C4%90%E1%BB%9CI-0d0a1a?style=flat-square&labelColor=7b5ea7" alt=""/>
-&nbsp;
-<img src="https://img.shields.io/badge/%F0%9F%93%B2_1_%E1%BB%A8NG_D%E1%BB%A4NG_PROXY-0d0a1a?style=flat-square&labelColor=FF007F" alt=""/>
-&nbsp;
-<img src="https://img.shields.io/badge/%F0%9F%8D%8E_iOS_15+-0d0a1a?style=flat-square&labelColor=462670" alt=""/>
-&nbsp;
-<img src="https://img.shields.io/badge/%F0%9F%94%92_M%C3%83_NGU%E1%BB%92N_M%E1%BB%9E_100%25-0d0a1a?style=flat-square&labelColor=2d1b4e" alt=""/>
-
-<br><br>
-
-<details>
-<summary>🌐 <b>English Quick Overview</b> (Click to expand)</summary>
-
-<br>
-
-**NguyenNgocAnhTu — Premium iOS Networking, AdBlock & Privacy Suite (`v3.2.7-apex`)**
-
-- **8 Supported iOS Proxy Clients:** Shadowrocket (Main & Dedicated), Surge, Loon, Quantumult X, Egern, Stash, and LanceX — 100% synchronized MITM hostnames & scripts.
-- **Privacy & AdBlock Rule-Sets:** Curated `Rules/*.list` for Ads, Tracking, Gambling, AI Proxy, Streaming Proxy, Gaming Direct, and VN Banking Direct — continuously audited by CI (`validate.py`).
-- **Open-Source & Zero Jailbreak:** Works natively on stock iOS 15+ devices with automated CI/CD verification.
-- **Support the Project:** If this suite saves you time, consider giving the repository a **Star** ⭐ or opening a topic in **Discussions**!
-
-</details>
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-### 🛠️ Công nghệ sử dụng
-
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=js,regex,apple,github,vscode,discord,git,powershell&theme=dark" alt="Skill Icons" />
-  </a>
-</p>
-
-</div>
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<!-- ✦               BẢNG THỐNG KÊ NHANH — DASHBOARD                  ✦ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+[Cập nhật](#cap-nhat-moi-nhat) · [Ghi công](#tac-gia-ghi-cong) · [Giấy phép](LICENSE) · [Đóng góp](CONTRIBUTING.md)
 
 <div align="center">
-
-<br>
-
-### 💎 ─── Bảng Thống Kê Nhanh ─── 💎
-
-<br>
-
-<table>
-<tr>
-<td align="center" width="16.6%">
-<img src="https://img.shields.io/badge/350+-c9a84c?style=flat-square&labelColor=0D1117" alt=""/><br>
-<b>📱 Ứng dụng</b><br>
-<sub>Hỗ trợ & cập nhật</sub>
-</td>
-<td align="center" width="16.6%">
-<img src="https://img.shields.io/badge/8-7b5ea7?style=flat-square&labelColor=0D1117" alt=""/><br>
-<b>🖥️ Nền tảng</b><br>
-<sub>Proxy hỗ trợ</sub>
-</td>
-<td align="center" width="16.6%">
-<img src="https://img.shields.io/badge/$0-462670?style=flat-square&labelColor=0D1117" alt=""/><br>
-<b>💰 Chi phí</b><br>
-<sub>Module miễn phí</sub>
-</td>
-<td align="center" width="16.6%">
-<img src="https://img.shields.io/badge/iOS_15+-5b3a8c?style=flat-square&labelColor=0D1117" alt=""/><br>
-<b>🍎 Tương thích</b><br>
-<sub>iPhone & iPad</sub>
-</td>
-<td align="center" width="16.6%">
-<img src="https://img.shields.io/badge/∞-c9a84c?style=flat-square&labelColor=0D1117" alt=""/><br>
-<b>⏰ Thời hạn</b><br>
-<sub>Vĩnh viễn</sub>
-</td>
-<td align="center" width="16.6%">
-<img src="https://img.shields.io/badge/100%25-7b5ea7?style=flat-square&labelColor=0D1117" alt=""/><br>
-<b>🔓 Mã nguồn mở</b><br>
-<sub>Minh bạch</sub>
-</td>
-</tr>
-</table>
-
-</div>
-
-<br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<!-- ✦               MỤC LỤC ĐIỀU HƯỚNG                               ✦ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%F0%9F%93%8B%20M%E1%BB%A4C%20L%E1%BB%A4C%20%C4%90I%E1%BB%80U%20H%C6%AF%E1%BB%9ANG&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
-
-## ✦ ── 📋 Mục Lục Điều Hướng ── ✦
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=12&duration=2000&pause=800&color=7B5EA7&center=true&vCenter=true&repeat=true&width=400&height=20&lines=%F0%9F%93%8C+Nh%E1%BA%A5n+v%C3%A0o+m%E1%BB%A5c+b%E1%BA%A5t+k%E1%BB%B3+%C4%91%E1%BB%83+chuy%E1%BB%83n+nhanh" alt="nav" />
-
-</div>
-
-<div align="center">
-
-| | Mục | Mô tả nhanh |
-|:---:|:---|:---|
-| [`01`](#tinh-nang-noi-bat) | ✨ **Tính năng nổi bật** | Những gì module mang lại |
-| [`02`](#tai-sao-chon) | 🔥 **Tại sao chọn chúng tôi** | 6 lý do đẳng cấp |
-| [`03`](#cap-nhat-moi-nhat) | 🆕 **Cập nhật mới nhất** | Lịch sử thay đổi theo dòng thời gian |
-| [`04`](#yeu-cau-cai-dat) | 🛠️ **Yêu cầu trước khi cài** | Chuẩn bị trước khi bắt đầu |
-| [`05`](#nguyen-ly-hoat-dong) | 🧠 **Nguyên lý hoạt động** | Hiểu cách module vận hành |
-| [`06`](#chon-ung-dung-proxy) | 📥 **Chọn ứng dụng proxy** | So sánh 8 ứng dụng chi tiết |
-| [`07`](#huong-dan-cai-dat) | 📖 **Cách sử dụng & Cài đặt** | Từng bước cực kỳ chi tiết |
-| [`08`](#danh-sach-ung-dung) | 📱 **Danh sách 350+ ứng dụng** | Tất cả app được hỗ trợ |
-| [`09`](#locket-gold-dns) | 🔒 **Locket Gold DNS** | Giữ Gold không cần proxy |
-| [`10`](#tuy-chinh-youtube) | ⚙️ **Tuỳ chỉnh YouTube** | Đổi ngôn ngữ, ẩn nút |
-| [`11`](#xu-ly-su-co-faq) | ❓ **Xử lý sự cố & FAQ** | Gặp lỗi? Xem đây |
-| [`12`](#tac-gia-ghi-cong) | 👑 **Tác giả & Ghi công** | Thông tin tác giả & cộng tác viên |
-| [`13`](#giay-phep) | ⚖️ **Giấy phép** | AGPL-3.0 |
-| [`14`](#duong-dan-ho-tro) | 🔗 **Đường dẫn hỗ trợ** | Liên kết nhanh |
-| [`15`](#cong-dong-dong-gop) | 🤝 **Cộng đồng & Đóng góp** | Cách tham gia đóng góp |
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<!-- ✦              01 — TÍNH NĂNG NỔI BẬT (BẢNG 2 CỘT)             ✦ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%E2%9C%A8%20T%C3%8DNH%20N%C4%82NG%20N%E1%BB%94I%20B%E1%BA%ACT&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
 
 <a id="tinh-nang-noi-bat"></a>
 
 ## ✨ Tính năng nổi bật
 
 <br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2500&pause=800&color=00F0FF&background=0D111700&center=true&vCenter=true&repeat=true&width=650&height=30&lines=YouTube+%E2%80%A2+Spotify+%E2%80%A2+Locket+%E2%80%A2+iTunes+%E2%80%A2+v%C3%A0+64%2B+%E1%BB%A9ng+d%E1%BB%A5ng+kh%C3%A1c..." alt="apps" />
 
 </div>
 
@@ -378,122 +164,19 @@
 </tr>
 </table>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<!-- ✦              TẠI SAO CHỌN CHÚNG TÔI — CARD 2 CỘT              ✦ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%F0%9F%94%A5%20T%E1%BA%A0I%20SAO%20CH%E1%BB%8CN%20PREMIUM%20UNLOCKER&fontSize=18&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
-
 <a id="tai-sao-chon"></a>
 
-## ✦ ── 🔥 Tại sao chọn Premium Unlocker? ── ✦
+## Trước khi dùng cấu hình
 
-<br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=3000&pause=1000&color=00F0FF&background=0D111700&center=true&vCenter=true&repeat=true&width=550&height=25&lines=%F0%9F%92%8E+Tr%E1%BA%A3i+nghi%E1%BB%87m+thu%E1%BA%A7n+khi%E1%BA%BFt+%E2%80%94+Kh%C3%B4ng+tho%E1%BA%A3+hi%E1%BB%87p+v%E1%BB%81+ch%E1%BA%A5t+l%C6%B0%E1%BB%A3ng" alt="why" />
-
-</div>
-
-<br>
-
-<table>
-<tr>
-<td width="50%" valign="top">
+Các ứng dụng proxy có thể dùng định dạng và cơ chế cập nhật khác nhau. Hãy lưu cấu hình hiện có để có thể khôi phục nếu kết nối gặp lỗi. Mức dùng pin và độ trễ phụ thuộc vào thiết bị, lưu lượng và tập quy tắc đã bật.
 
 <div align="center">
-
-### 🔓 Không Jailbreak
-
-</div>
-
-> Hoạt động hoàn hảo trên máy **nguyên gốc**. Không cần jailbreak, không cần sideload, không vi phạm bảo hành thiết bị. Chỉ cần 1 ứng dụng proxy từ App Store.
-
-</td>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### ⚡ Tối Ưu Hiệu Năng
-
-</div>
-
-> Script được viết **tối giản**, chỉ sửa đúng dữ liệu cần thiết. Không gây chậm máy, không tốn pin, không chiếm bộ nhớ. Trải nghiệm mượt mà như máy gốc.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### 🛡️ An Toàn Tuyệt Đối
-
-</div>
-
-> Mã nguồn mở **100%** — ai cũng có thể đọc và kiểm tra. Không thu thập dữ liệu cá nhân, không gửi thông tin đi đâu, không hack máy chủ.
-
-</td>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### 🔄 Cập Nhật Liên Tục
-
-</div>
-
-> Đội ngũ tác giả **theo dõi sát** mọi thay đổi API của ứng dụng. Khi có bản cập nhật, module tự động tải về — bạn không cần làm gì thêm.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### 🌐 Đa Nền Tảng
-
-</div>
-
-> Hỗ trợ **8 định dạng proxy** phổ biến nhất: Shadowrocket (Main & Dedicated), LanceX, Egern, Loon, Quantumult X, Stash, Surge. Dùng app nào cũng được.
-
-</td>
-<td width="50%" valign="top">
-
-<div align="center">
-
-### 💎 Miễn Phí Trọn Đời
-
-</div>
-
-> Module **hoàn toàn miễn phí**, không có bất kỳ ẩn phí nào. Không quảng cáo, không bắt đăng ký, không giới hạn thời gian. Dùng mãi mãi.
-
-</td>
-</tr>
-</table>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<!-- ✦              02 — CẬP NHẬT MỚI NHẤT (TIMELINE)                ✦ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%F0%9F%86%95%20C%E1%BA%ACP%20NH%E1%BA%ACT%20M%E1%BB%9AI%20NH%E1%BA%A4T&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
 
 <a id="cap-nhat-moi-nhat"></a>
 
-## ✦ ── 🆕 Cập nhật mới nhất ── ✦
+## 🆕 Cập nhật mới nhất
 
 <br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=3000&pause=1000&color=00F0FF&background=0D111700&center=true&vCenter=true&repeat=true&width=500&height=25&lines=%F0%9F%94%84+Module+%C4%91%C6%B0%E1%BB%A3c+c%E1%BA%ADp+nh%E1%BA%ADt+li%C3%AAn+t%E1%BB%A5c+%E2%80%94+Lu%C3%B4n+d%E1%BA%ABn+%C4%91%E1%BA%A7u+xu+h%C6%B0%E1%BB%9Bng" alt="update" />
 
 </div>
 
@@ -548,20 +231,13 @@
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 <!-- ✦              03 — YÊU CẦU TRƯỚC KHI CÀI                       ✦ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%F0%9F%9B%A0%EF%B8%8F%20Y%C3%8AU%20C%E1%BA%A6U%20TR%C6%AF%E1%BB%9AC%20KHI%20C%C3%80I&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
-
 <a id="yeu-cau-cai-dat"></a>
 
-## ✦ ── 🛠️ Yêu cầu trước khi cài ── ✦
+## 🛠️ Yêu cầu trước khi cài
 
 </div>
 
@@ -588,20 +264,13 @@
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 <!-- ✦              04 — NGUYÊN LÝ HOẠT ĐỘNG                         ✦ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%F0%9F%A7%A0%20NGUY%C3%8AN%20L%C3%9D%20HO%E1%BA%A0T%20%C4%90%E1%BB%98NG&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
-
 <a id="nguyen-ly-hoat-dong"></a>
 
-## ✦ ── 🧠 Nguyên lý hoạt động ── ✦
+## 🧠 Nguyên lý hoạt động
 
 </div>
 
@@ -689,7 +358,6 @@ graph TD
 
 </div>
 
-
 <br>
 
 <div align="center">
@@ -706,24 +374,15 @@ graph TD
 > Có MITM:        App ──── [🔓 Giải mã] ──── Server    → Proxy đọc & sửa được → ✅ Thành công
 > ```
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 <!-- ✦              05 — CHỌN ỨNG DỤNG PROXY                         ✦ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%F0%9F%93%A5%20CH%E1%BB%8CN%20%E1%BB%A8NG%20D%E1%BB%A4NG%20PROXY&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
-
 <a id="chon-ung-dung-proxy"></a>
 
-## ✦ ── 📥 Chọn ứng dụng proxy ── ✦
+## 📥 Chọn ứng dụng proxy
 
 <br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=2000&pause=1000&color=00F0FF&background=0D111700&center=true&vCenter=true&repeat=true&width=600&height=25&lines=%F0%9F%92%8E+Ng%C6%B0%E1%BB%9Di+m%E1%BB%9Bi+n%C3%AAn+ch%E1%BB%8Dn+Shadowrocket+(%242.99)+%E2%80%94+D%E1%BB%85+nh%E1%BA%A5t+v%C3%A0+ph%E1%BB%95+bi%E1%BA%BFn+nh%E1%BA%A5t" alt="tip" />
 
 </div>
 
@@ -814,20 +473,13 @@ graph TD
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 <!-- ✦       06 — CÁCH SỬ DỤNG & HƯỚNG DẪN CÀI ĐẶT CHI TIẾT        ✦ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%F0%9F%93%96%20H%C6%AF%E1%BB%9ANG%20D%E1%BA%AAN%20C%C3%80I%20%C4%90%E1%BA%B6T%20CHI%20TI%E1%BA%BET&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
-
 <a id="huong-dan-cai-dat"></a>
 
-## ✦ ── 📖 Cách sử dụng & Hướng dẫn cài đặt chi tiết ── ✦
+## 📖 Cách sử dụng & Hướng dẫn cài đặt chi tiết
 
 <br>
 
@@ -843,8 +495,6 @@ graph TD
 </div>
 
 <br>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <div align="center">
 
@@ -1005,7 +655,7 @@ https://raw.githubusercontent.com/K4Z3X0R/NguyenNgocAnhTu/master/Module/NguyenNg
 > 1. Tắt hoàn toàn ứng dụng (vuốt lên kill)
 > 2. Đợi 3-5 giây
 > 3. Mở lại ứng dụng
-> 4. Nếu vẫn không được → xem phần [Xử lý sự cố](#-xử-lý-sự-cố--faq)
+> 4. Nếu vẫn không được → xem phần [Xử lý sự cố](#xu-ly-su-co-faq)
 
 </details>
 
@@ -1100,24 +750,15 @@ https://github.com/K4Z3X0R/NguyenNgocAnhTu/tree/master/Module
 
 </details>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 <!-- ✦              07 — DANH SÁCH 68+ ỨNG DỤNG HỖ TRỢ               ✦ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <div align="center">
 
 <a id="danh-sach-ung-dung"></a>
 
-## ✦ ── 📱 Danh sách 350+ ứng dụng hỗ trợ ── ✦
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%F0%9F%93%B1%2068%2B%20%E1%BB%A8NG%20D%E1%BB%A4NG%20H%E1%BB%96%20TR%E1%BB%A2&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
+## 📱 Danh sách 350+ ứng dụng hỗ trợ
 
 <br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&duration=2000&pause=500&color=00F0FF&background=0D111700&center=true&vCenter=true&repeat=true&width=700&height=25&lines=%F0%9F%8E%AC+Gi%E1%BA%A3i+tr%C3%AD+%E2%80%A2+%F0%9F%8E%A8+Ch%E1%BB%89nh+%E1%BA%A3nh+%E2%80%A2+%F0%9F%93%9A+H%E1%BB%8Dc+t%E1%BA%ADp+%E2%80%A2+%F0%9F%A7%98+S%E1%BB%A9c+kho%E1%BA%BB+%E2%80%A2+%F0%9F%8D%8E+%C4%90%E1%BA%B7c+bi%E1%BB%87t" alt="categories" />
 
 </div>
 
@@ -1322,18 +963,13 @@ https://github.com/K4Z3X0R/NguyenNgocAnhTu/tree/master/Module
 
 </details>
 
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 <!-- ✦              08 — LOCKET GOLD DNS                              ✦ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%F0%9F%94%92%20LOCKET%20GOLD%20DNS&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
-
 <a id="locket-gold-dns"></a>
 
-## ✦ ── 🔒 Locket Gold DNS — Giữ Gold vĩnh viễn ── ✦
+## 🔒 Locket Gold DNS — Giữ Gold vĩnh viễn
 
 </div>
 
@@ -1409,20 +1045,13 @@ https://github.com/K4Z3X0R/NguyenNgocAnhTu/tree/master/Module
 | 📈 | **AppsFlyer** | Theo dõi nguồn cài đặt | `launches.appsflyer.com` | 6 |
 | 📉 | **Mixpanel** | Phân tích dữ liệu sử dụng | `api.mixpanel.com` | 4 |
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 <!-- ✦              09 — TUỲ CHỈNH YOUTUBE NÂNG CAO                   ✦ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%E2%9A%99%EF%B8%8F%20TU%E1%BB%B2%20CH%E1%BB%88NH%20YOUTUBE%20N%C3%82NG%20CAO&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
-
 <a id="tuy-chinh-youtube"></a>
 
-## ✦ ── ⚙️ Tuỳ chỉnh YouTube nâng cao ── ✦
+## ⚙️ Tuỳ chỉnh YouTube nâng cao
 
 </div>
 
@@ -1504,24 +1133,15 @@ https://github.com/K4Z3X0R/NguyenNgocAnhTu/tree/master/Module
 
 </details>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 <!-- ✦              10 — XỬ LÝ SỰ CỐ & FAQ                           ✦ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%E2%9D%93%20X%E1%BB%AC%20L%C3%9D%20S%E1%BB%B0%20C%E1%BB%90%20V%C3%80%20FAQ&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
-
 <a id="xu-ly-su-co-faq"></a>
 
-## ✦ ── ❓ Xử lý sự cố & FAQ ── ✦
+## ❓ Xử lý sự cố & FAQ
 
 <br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=3000&pause=1000&color=00F0FF&background=0D111700&center=true&vCenter=true&repeat=true&width=500&height=25&lines=G%E1%BA%B7p+l%E1%BB%97i%3F+%C4%90%E1%BB%ABng+lo%2C+xem+h%C6%B0%E1%BB%9Bng+d%E1%BA%ABn+chi+ti%E1%BA%BFt+b%C3%AAn+d%C6%B0%E1%BB%9Bi+%F0%9F%91%87" alt="faq" />
 
 </div>
 
@@ -1609,7 +1229,7 @@ https://github.com/K4Z3X0R/NguyenNgocAnhTu/tree/master/Module
 |:---:|:---|:---|
 | 🔓 | Có cần jailbreak không? | **Không.** Chỉ cần ứng dụng proxy mua trên App Store |
 | 🚨 | Có bị khoá tài khoản không? | Rủi ro gần như **bằng 0**. Script chỉ sửa dữ liệu trả về, không hack server |
-| 🔒 | Có an toàn không? | **Có.** Mã nguồn mở 100%, ai cũng có thể đọc và kiểm tra code |
+| 🔒 | Cần kiểm tra gì? | Đọc mã nguồn, kiểm tra tên miền và quyền của mô-đun trước khi bật. |
 | 📶 | Hoạt động khi không có mạng? | **Không.** Cần bật proxy (trừ Locket có DNS Profile) |
 | 🔄 | Cập nhật module thế nào? | Ứng dụng proxy **tự động** cập nhật module theo URL đã thêm |
 | 🤖 | Dùng được trên Android? | **Không.** Chỉ hỗ trợ iOS/iPadOS |
@@ -1620,20 +1240,13 @@ https://github.com/K4Z3X0R/NguyenNgocAnhTu/tree/master/Module
 | ⏰ | Module có hết hạn không? | **Không.** Miễn phí vĩnh viễn, cập nhật liên tục |
 | 🌍 | Cần VPN nước ngoài không? | **Không.** Module hoạt động với mọi kết nối mạng |
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 <!-- ✦              11 — TÁC GIẢ & GHI CÔNG                          ✦ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%F0%9F%91%91%20T%C3%81C%20GI%E1%BA%A2%20V%C3%80%20GHI%20C%C3%94NG&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
-
 <a id="tac-gia-ghi-cong"></a>
 
-## ✦ ── 👑 Tác giả & Ghi công ── ✦
+## 👑 Tác giả & Ghi công
 
 <br>
 
@@ -1657,20 +1270,13 @@ https://github.com/K4Z3X0R/NguyenNgocAnhTu/tree/master/Module
 | 🧘 | **[Alex0510](https://github.com/Alex0510)** | Script sức khoẻ | Calm Premium |
 | 📸 | **[89996462](https://github.com/89996462)** | Script camera | Varlens Premium |
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 <!-- ✦              12 — GIẤY PHÉP                                    ✦ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%E2%9A%96%EF%B8%8F%20GI%E1%BA%A4Y%20PH%C3%89P&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
-
 <a id="giay-phep"></a>
 
-## ✦ ── ⚖️ Giấy phép ── ✦
+## ⚖️ Giấy phép
 
 </div>
 
@@ -1692,20 +1298,13 @@ https://github.com/K4Z3X0R/NguyenNgocAnhTu/tree/master/Module
 > - Nếu bạn thấy ứng dụng hữu ích, hãy **ủng hộ nhà phát triển** bằng cách mua gói Premium chính thức.
 > - Module có thể **ngừng hoạt động** bất cứ lúc nào nếu nhà phát triển thay đổi API.
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 <!-- ✦              13 — ĐƯỜNG DẪN HỖ TRỢ                            ✦ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%F0%9F%94%97%20%C4%90%C6%AF%E1%BB%9CNG%20D%E1%BA%AAN%20H%E1%BB%96%20TR%E1%BB%A2&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
-
 <a id="duong-dan-ho-tro"></a>
 
-## ✦ ── 🔗 Đường dẫn hỗ trợ ── ✦
+## 🔗 Đường dẫn hỗ trợ
 
 </div>
 
@@ -1720,29 +1319,20 @@ https://github.com/K4Z3X0R/NguyenNgocAnhTu/tree/master/Module
 | 🐛 | **Báo lỗi** | [Issues](https://github.com/K4Z3X0R/NguyenNgocAnhTu/issues) | Gửi yêu cầu hoặc báo lỗi |
 | 📥 | **Phiên bản** | [Releases](https://github.com/K4Z3X0R/NguyenNgocAnhTu/releases) | Tải phiên bản mới nhất |
 | 👤 | **Tác giả** | [github.com/K4Z3X0R](https://github.com/K4Z3X0R) | Trang cá nhân tác giả |
-| 📝 | **Nhật ký** | [Cập nhật mới nhất](#--cập-nhật-mới-nhất) | Lịch sử thay đổi phiên bản |
+| 📝 | **Nhật ký** | [Cập nhật mới nhất](#cap-nhat-moi-nhat) | Lịch sử thay đổi phiên bản |
 | 📜 | **Giấy phép** | [LICENSE](https://github.com/K4Z3X0R/NguyenNgocAnhTu/blob/master/LICENSE) | Điều khoản mã nguồn mở AGPL-3.0 |
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 <!-- ✦              15 — CỘNG ĐỒNG & ĐÓNG GÓP                        ✦ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,100:1c0836&height=45&section=header&text=%F0%9F%A4%9D%20C%E1%BB%98NG%20%C4%90%E1%BB%92NG%20V%C3%80%20%C4%90%C3%93NG%20G%C3%93P&fontSize=20&fontColor=00F0FF&animation=twinkling&fontAlignY=55" width="70%"/>
-
 <a id="cong-dong-dong-gop"></a>
 
-## ✦ ── 🤝 Cộng đồng & Đóng góp ── ✦
+## 🤝 Cộng đồng & Đóng góp
 
 <br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=14&duration=3000&pause=1000&color=00F0FF&background=0D111700&center=true&vCenter=true&repeat=true&width=550&height=25&lines=%E2%9C%A8+M%E1%BB%8Di+%C4%91%C3%B3ng+g%C3%B3p+%C4%91%E1%BB%81u+%C4%91%C6%B0%E1%BB%A3c+tr%C3%A2n+tr%E1%BB%8Dng+%E2%80%94+C%C3%B9ng+x%C3%A2y+d%E1%BB%B1ng+c%E1%BB%99ng+%C4%91%E1%BB%93ng+m%E1%BA%A1nh+m%E1%BA%BD!" alt="community" />
 
 </div>
 
@@ -1753,7 +1343,7 @@ https://github.com/K4Z3X0R/NguyenNgocAnhTu/tree/master/Module
 | | Tài liệu | Mô tả |
 |:---:|:---|:---|
 | 🐛 | **[Báo lỗi & Yêu cầu](https://github.com/K4Z3X0R/NguyenNgocAnhTu/issues)** | Gửi yêu cầu ứng dụng mới hoặc báo cáo lỗi |
-| 📝 | **[Nhật ký thay đổi](#--cập-nhật-mới-nhất)** | Lịch sử phiên bản & chi tiết cập nhật theo dòng thời gian |
+| 📝 | **[Nhật ký thay đổi](#cap-nhat-moi-nhat)** | Lịch sử phiên bản & chi tiết cập nhật theo dòng thời gian |
 | 📜 | **[Giấy phép AGPL-3.0](https://github.com/K4Z3X0R/NguyenNgocAnhTu/blob/master/LICENSE)** | Điều khoản sử dụng mã nguồn mở |
 
 </div>
@@ -1766,88 +1356,6 @@ https://github.com/K4Z3X0R/NguyenNgocAnhTu/tree/master/Module
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+---
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-<!-- ✦                          FOOTER                                ✦ -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<div align="center">
-
-<br>
-
-
-### 💎 ─── Nếu thấy hữu ích, hãy nhấn Star cho repo này! ─── 💎
-
-<br>
-
-<!-- STAR HISTORY -->
-
-### ⭐ Star History
-
-<a href="https://star-history.com/#K4Z3X0R/NguyenNgocAnhTu&Date">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=K4Z3X0R/NguyenNgocAnhTu&type=Date&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=K4Z3X0R/NguyenNgocAnhTu&type=Date" />
-  <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=K4Z3X0R/NguyenNgocAnhTu&type=Date&theme=dark" width="70%" />
-</picture>
-</a>
-
-<br>
-
-<!-- GITHUB STATS + STREAK -->
-<img src="https://github-readme-stats-eight-theta.vercel.app/api?username=K4Z3X0R&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" width="49%" alt="stats"/>
-<img src="https://github-readme-streak-stats.herokuapp.com?user=K4Z3X0R&theme=radical&hide_border=true&background=0D1117" width="49%" alt="streak"/>
-
-<br><br>
-
-<!-- TOP LANGUAGES -->
-<img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=K4Z3X0R&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" width="45%" alt="languages"/>
-
-<br><br>
-
-<!-- CONTRIBUTION GRAPH -->
-<a href="https://github.com/K4Z3X0R">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="95%" alt="Contribution Activity"/>
-</a>
-
-<br><br>
-
-<!-- SOCIAL BADGES -->
-<a href="https://github.com/K4Z3X0R/NguyenNgocAnhTu"><img src="https://img.shields.io/badge/%E2%AD%90_Star_Repo_N%C3%A0y-00F0FF?style=for-the-badge&logo=github&logoColor=0D1117&labelColor=0D1117" alt="star"/></a>
-&nbsp;
-<a href="https://github.com/K4Z3X0R/NguyenNgocAnhTu/fork"><img src="https://img.shields.io/badge/%F0%9F%8D%B4_Fork_Repo-FF007F?style=for-the-badge&logo=git&logoColor=white&labelColor=0D1117" alt="fork"/></a>
-&nbsp;
-<a href="https://www.facebook.com/NguyenNgocAnhTu.VN"><img src="https://img.shields.io/badge/%F0%9F%92%AC_Facebook-5b3a8c?style=for-the-badge&logo=facebook&logoColor=white&labelColor=0D1117" alt="facebook"/></a>
-&nbsp;
-<a href="https://github.com/K4Z3X0R/NguyenNgocAnhTu/issues"><img src="https://img.shields.io/badge/%F0%9F%90%9B_B%C3%A1o_L%E1%BB%97i-8A2BE2?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="issues"/></a>
-
-<br><br>
-
-<!-- VISITOR COUNTER -->
-<img src="https://komarev.com/ghpvc/?username=K4Z3X0R-NguyenNgocAnhTu&style=for-the-badge&color=7b5ea7&labelColor=0D1117&label=%F0%9F%91%80+L%C6%AF%E1%BB%A2T+XEM" alt="views"/>
-
-<br><br>
-
-<!-- ANIMATED THANK YOU -->
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&duration=4000&pause=1500&color=00F0FF&background=0D111700&center=true&vCenter=true&repeat=true&width=650&height=40&lines=%F0%9F%99%8F+C%E1%BA%A2M+%C6%A0N+B%E1%BA%A0N+%C4%90%C3%83+GH%C3%89+TH%C4%82M!;%E2%AD%90+%C4%90%E1%BB%AANG+QU%C3%8AN+NH%E1%BA%A4N+STAR+N%E1%BA%BEU+TH%E1%BA%A4Y+H%E1%BB%AEU+%C3%8DCH!;%F0%9F%92%8E+MADE+WITH+LOVE+IN+VIETNAM+%F0%9F%87%BB%F0%9F%87%B3" alt="thanks" />
-
-<br><br>
-
-<div align="center">
-
-> ### 💎 Giấy phép AGPL-3.0 © 2026 Nguyễn Ngọc Anh Tú
->
-> **Made with ❤️ in Vietnam 🇻🇳**
->
-> ✦ Tinh hoa công nghệ — Đẳng cấp khác biệt ✦ <br>
-> ✦ Bứt phá giới hạn — Trải nghiệm thuần khiết ✦
-
-</div>
-
-<br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:20003B&height=150&section=footer&animation=twinkling"/>
-
-</div>
+© 2026 Nguyễn Ngọc Anh Tú · [AGPL-3.0](LICENSE) · [Hướng dẫn đóng góp](CONTRIBUTING.md)
