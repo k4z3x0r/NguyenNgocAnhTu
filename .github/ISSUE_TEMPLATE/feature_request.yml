@@ -1,0 +1,25 @@
+name: Đề xuất tính năng / Rule mới
+description: Gửi yêu cầu bổ sung ứng dụng, quy tắc định tuyến hoặc cải thiện module.
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Nếu bạn chỉ cần hỏi đáp cách cài đặt hoặc xử lý lỗi cá nhân, hãy đặt câu hỏi tại [GitHub Discussions (Q&A)](https://github.com/k4z3x0r/NguyenNgocAnhTu/discussions/categories/q-a) để được hỗ trợ nhanh nhất.
+  - type: dropdown
+    id: category
+    attributes:
+      label: Loại đề xuất
+      options:
+        - Bổ sung Rule-Set (Ads / Tracking / Direct / AI / Gaming)
+        - Hỗ trợ ứng dụng / Module mới
+        - Tối ưu hiệu năng / Tài liệu hướng dẫn
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Mô tả chi tiết đề xuất
+      description: Nêu rõ tên ứng dụng/tên miền, nền tảng proxy đang dùng (Shadowrocket, Surge, Loon, Quantumult X, Egern, Stash, LanceX) và lý do cần bổ sung.
+    validations:
+      required: true
